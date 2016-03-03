@@ -11,6 +11,29 @@
 - Signature
 - Purpose Statement
 
+## Function Template
+```
+Name
+Signature
+Data Definition
+Purpose Statement
+
+Examples
+
+function definition
+```
+
+`Data Definition`: The set of possible values the data could be`.
+
+`Signature`: A function's parameter types and return types.
+Ex: `String Number -> Number` describes a function that takes 2 parameteres, a String and a Number, and returns a Number.
+
+`Purpose Statement`: One line describing what the function does. If you're using 'and/or', its probably doing too many things.
+
+`Example`: A function under controlled conditions that you expect to achieve a specific result. "Test".
+
+`Stub`: A function implementation that only fulfills the signature contract.
+
 ## Function Design Recipe
 1. Define Purpose Statement
 2. Define Signature
