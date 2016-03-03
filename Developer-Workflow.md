@@ -23,7 +23,7 @@ Examples
 function definition
 ```
 
-`Data Definition`: The set of possible values the data could be`.
+`Data Definition`: The set of possible values the data could be.
 
 `Signature`: A function's parameter types and return types.
 Ex: `String Number -> Number` describes a function that takes 2 parameteres, a String and a Number, and returns a Number.
