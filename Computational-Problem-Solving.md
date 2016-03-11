@@ -15,7 +15,7 @@
 2. Describe Data and Algorithms
     - Determine the type of data needed
     - Determine how the data is to be structured
-    - Find/Design appropriate algorithms to 
+    - Find/Design appropriate algorithms to transform problem state into solution state
 
 3. Implement Program
     - Represent data with the programming language
