@@ -1,4 +1,4 @@
-# Test Terms
+## Test Terms
 **User Story** - A single step in the user's experience. Written in the form:
 ```
 As a <type of user>,
@@ -21,3 +21,9 @@ then <expectation>
 2. Execute
 3. Verify
 4. Teardown
+
+## What to Test
+1. Happy Path
+2. Unhappy Path
+3. Edge Case
+4. Bug Fix
