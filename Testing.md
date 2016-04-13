@@ -1,0 +1,8 @@
+# Test Terms
+User Story - A single step in the user's experience. Written in the form (As a <type of user>, I want <some feature>, so I <reason why I want the feature>)
+
+Specification - All the features that must be implemented within the application to fulfill a User Story. 
+
+Feature - A definition of part of a user story. Written in the form (Given <context>, when <action>, then <expectation>).
+
+Test - Also known as an executable example, is the codification of a feature that is run via a test driver and tells the developer if the application has this feature.
