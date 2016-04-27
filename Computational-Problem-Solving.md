@@ -1,7 +1,7 @@
 ## Definitions
 - *Computation* - Action of mathematical calculation
 - *Computational Problem Solving* - Solving problems by the use of computation. Has two components: A representation and an algorithm.
-- *Representation* - captures all relevant aspects of the problem. Encapsulates constants and state needed to solve the problem in data definitions.
+- *Representation* - captures all relevant aspects of the problem. Describe constants and state needed to solve the problem in data definitions.
 - *Algorithm* - A series of steps that can be systematically followed for producing an answer to a specific type of problem. The algorithm solves the problem by transforming the starting representation into a new representation.
  
 > The key to designing reliable systems is to keep the design as simple as possible
