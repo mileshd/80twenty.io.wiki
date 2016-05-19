@@ -73,3 +73,6 @@ Includes everyone who needs to be involved throughout define/build/deploy stages
  4. Review and Repeat.
 
 ## Testing Best Practices
+ - Separation of concerns - write reusable tests by separating data setup and using small methods to do specific tasks.
+ - Rule of 3 - If code is copied 3 times, refactor it into its own method.
+ - Reusing test code - structure tests to have reusable code between tests.
