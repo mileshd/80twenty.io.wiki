@@ -51,5 +51,5 @@ Smaller systems work together to create larger systems.
 Isolation is required to focus on defined SUT boundaries.
  - `stub` - object that mimics interface and state of the dependency. It has the same method signature and returns a precanned response.
  - `mock` - verify an SUT behavior. This is useful when you want to know if a system interacted correctly with a dependency. Test if SUT is sending correct parameters to dependency call and is processing responses correctly.
-- `spy` - wrap or replace an existing dependency. It will record both inputs and outputs so they can be verified. Mocks create a new test double, while spies wrap or replace real objects.
-- `fake` - A stub that can be changed throughout the test. Useful for controlling unpredictability, such as timers and random generators.
+ - `spy` - wrap or replace an existing dependency. It will record both inputs and outputs so they can be verified. Mocks create a new test double, while spies wrap or replace real objects.
+ - `fake` - A stub that can be changed throughout the test. Useful for controlling unpredictability, such as timers and random generators.
