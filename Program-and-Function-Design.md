@@ -42,3 +42,10 @@ Ex: `String Number -> Number` describes a function that takes 2 parameteres, a S
 5. Create Examples
 6. Take inventory of what's given and what needs to be computed
 7. Write minimal code to pass examples
+
+## Interface Code Design Recipe
+1. Prevent default action (if any)
+2. Collect data
+3. Perform data validation
+4. Call library code
+5. Communicate results to user
