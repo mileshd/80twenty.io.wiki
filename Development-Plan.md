@@ -14,9 +14,16 @@ My biggest weaknesses are that I can be timid and hesitant to take action, I ten
 ### Goals
 
 ## Project Management
+I use Trello to manage my projects and work done for each project. I have a "Projects" board and a board for each project, with tasks organized by their state of completion: "Backlog", "In Progress", "Done".
 
-## Brainstorming / Experimentation
+## Working
+I define two primary types of work involved in software development: experimenting and execution.
 
-## Planning
+### Experimenting
+This is when I recognize a gap between my current knowledge and the knowledge required to solve my problem. I make a sandbox configured to test only the technology of interest and is removed of the business domain as much as possible.The result of this experimentation is POC code that I can use when applying the pattern in a production project. No code written in experimentation should be copied directly into an existing project.
 
-## Execution
+### Execution
+This is where I follow my development workflow: First I define a task in terms of a git commit on paper, then enter it into my Trello Board. I write my test first, pass the test by implementing my feature, and refactor.
+
+### Working Rhythm
+I work in 25 minute pomodoros, followed by 3-5 minute breaks. During my breaks I move around, stretch, juggle, drink water, listen to music, and stretch.
