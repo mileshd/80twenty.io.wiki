@@ -19,6 +19,7 @@ The activity groups within the workflow may occur in any order. The most typical
 
 ### Planning
 Planning is
+
 This group has the following activities: 
  - Define the business value behind the application/feature
  - Enumerate user stories
@@ -27,18 +28,19 @@ This group has the following activities:
  - Triage work units
 
 ### Discovery
-Discovery is about recognizing the gap between my current knowledge and the knowledge required to solve my problem. 
+Discovery is about recognizing the gap between my current knowledge and the knowledge required to solve my problem.
+
+This group contains activities the following activities:
+ - Reading documentation
+ - Completing tutorials
+ - Prototyping Code
+ - Whiteboarding
 
 ### Execution
+I select the highest priority work unit, and then work on it for a pomodoro (25 minute period). If I finish the work unit before time has expired, I select the new highest priority item. Each pomodoro is followed by 5 minute break, where I may stretch, juggle, meditate, or do something relaxing. After 4 pomodoros I take a 20-30 minute break. This is also a natural point to shift work domains.
 
-### Experimenting
-This is when I recognize a gap between my current knowledge and the knowledge required to solve my problem. I make a sandbox configured to test only the technology of interest and is removed of the business domain as much as possible.The result of this experimentation is POC code that I can use when applying the pattern in a production project. No code written in experimentation should be copied directly into an existing project.
-
-### Execution
-This is where I follow my development workflow: First I define a task in terms of a git commit on paper, then enter it into my Trello Board. I write my test first, pass the test by implementing my feature, and refactor.
+## Reflection
+At the end of each week, reflect on the previous week. Write down what went well, how it could have been improved, and your plans to make the upcoming week even better. 
 
 ## Project Management
-I use Trello to manage my projects and work done for each project. I have a "Projects" board and a board for each project, with tasks organized by their state of completion: "Backlog", "In Progress", "Done".
-
-### Working Rhythm
-I work in 25 minute pomodoros, followed by 3-5 minute breaks. During my breaks I move around, stretch, juggle, drink water, listen to music, and stretch.
+I use Trello to manage my projects and work units for each project. I have a "Projects" board and a board for each project, with tasks organized by their state of completion: "Backlog", "In Progress", "Done".
