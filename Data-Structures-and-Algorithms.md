@@ -169,7 +169,41 @@ Example:
 
 ```
 function selectionSort(array, comparator) {
+  comparator = comparator || defaultComparator;
+  
+  array.forEach(function selectionInnerSort(element, index) {
+    // for each position, find index of minimum value in subarray starting that that position
+    var minValue = element;
+    var minIndex = index;
 
+    // traverse a subarray, by increasing the index pointer for each iteration
+    // starting further and further up the list
+    for (var i = index; i < array.length; i += 1) {
+      if (comparator(array[i], minValue) < 0) {
+        minValue = array[i];
+        minIndex = i;
+      }
+    }
+
+    array = swap(array, index, minIndex);
+  });
+  return array;
+}
+
+function swap(arr, i1, i2) {
+  var temp = arr[i1];
+  arr[i1] = arr[i2];
+  arr[i2] = temp;
+  return arr;
+}
+
+function defaultComparator(a, b) {
+  if (a < b) {
+    return -1; // a comes first
+  } else if (a > b) {
+    return 1; // b comes first
+  }
+  return 0;
 }
 ```
 ### Insertion Sort
