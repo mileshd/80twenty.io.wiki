@@ -208,6 +208,63 @@ function defaultComparator(a, b) {
 ```
 ### Insertion Sort
 
+Iterate over array and grow a sorted array behind the current element.
+
+For each position, compare value of element with previous elements and swap positions if previous
+element is larger.
+
+```
+[3,4,5|
+sorted| unsorted
+swaps:
+[3,4,1,5|2
+```
+
+```
+// Array -> Array
+// sort the passed in array using the insertion sort algorithm
+function insertionSort(array, comparator) {
+    var index;
+    comparator = comparator || defaultComparator;
+
+    // start at index 1 as sublist of array[0] is already sorted
+    for (index = 1; index < array.length; index += 1) {
+        var value = array[index];
+        var compareIndex = index - 1;
+        // swap with left element while < value
+        while (compareIndex > -1 && comparator(array[compareIndex], value) > 0) {
+            array = swap(array, compareIndex, index);
+            index = compareIndex;
+            compareIndex -= 1;
+        }
+    }
+    return array;
+}
+
+// Number Number -> Number
+// Indicate which of the passed in numbers is larger
+// 1: a is larger, 0: they are equal, -1: b is larger
+
+function defaultComparator(a, b) {
+    if (a < b) {
+        return -1; // a comes first
+    } else if (a > b) {
+        return 1; // b comes first
+    } else {
+        return 0;
+    }
+}
+
+// Array Number Number -> Array
+// Swap the values at index i1 and i2
+
+function swap(arr, i1, i2) {
+    var temp = arr[i1];
+    arr[i1] = arr[i2];
+    arr[i2] = temp;
+    return arr;
+}
+```
 ### Merge Sort
 
 ### Quick Sort
