@@ -149,6 +149,29 @@ function bubbleSort(array) {
 
 ### Selection Sort
 
+Iterate over a passed in array and grow a sorted array behind the current element.
+
+Implementation: For each position, find the smallest element in the unsorted subarray starting at that position,
+and swap elements so that the smallest element is at the beginning of the unsorted subarray.
+
+Example:
+```
+[1,2,3|9,5,7,4]
+ sorted|unsorted
+```
+1. Smallest element in the unsorted subarray is 4
+2. Swap with element at the beginning of the unsorted subarray
+3. Sorted position has now grown
+```
+[1,2,3,4|5,7,9]
+  sorted|unsorted
+```
+
+```
+function selectionSort(array, comparator) {
+
+}
+```
 ### Insertion Sort
 
 ### Merge Sort
