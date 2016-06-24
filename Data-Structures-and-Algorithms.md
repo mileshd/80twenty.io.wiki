@@ -18,7 +18,7 @@
 
 A structure where insertion and deletion of items take place at one end called the top of the stack. The implementation is LIFO (Last In First Out). The three primary operations performed on stacks are 1) inserting an item into the stack (push), 2) deleting an item from the stack (pop), and 3) displaying the contents from the stack (pip).
 
-'''
+```
 function Stack(capacity) {
   this._capacity = capacity || Infinity;
   this._storage = {};
@@ -55,7 +55,7 @@ Stack.prototype.peek = function peek() {
 Stack.prototype.count = function count() {
   return this._count;
 };
-'''
+```
 
 ### Tree
 
