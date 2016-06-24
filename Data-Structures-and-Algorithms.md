@@ -12,6 +12,67 @@
 
 ### Queue
 
+A structure where elements are kept in order and the principal operations on the collection are adding elements to the rear (enqueue) and removing elements from the front (dequeue). The queue is a sequential data structure which adheres to FIFO (First In First Out).
+
+```
+function Queue(capacity) {
+    this._capacity = capacity || Infinity;
+    this._storage = {};
+    this._head = 0;
+    this._tail = 0;
+}
+
+// O(1)
+Queue.prototype.enqueue = function enqueue(value) {
+    if (this.count() < this._capacity) {
+        this._storage[this._tail] = value;
+        this._tail += 1;
+        return this.count();
+    }
+    return 'Max capacity already reached. Remove element before adding a new one.'
+};
+
+// O(1)
+Queue.prototype.dequeue = function dequeue() {
+    var value = this._storage[this._head];
+    delete this._storage[this._head];
+    if (this._head < this._tail) {
+        this._head += 1;
+    }
+    return value;
+};
+
+// O(1)
+Queue.prototype.peek = function peek() {
+    return this._storage[this._head];
+};
+
+// O(1)
+Queue.prototype.count = function count() {
+    return this._tail - this._head;
+};
+
+// O(n)
+Queue.prototype.contains = function contains(value) {
+    for (var i = this._head; i < this._tail; i += 1) {
+        if (value === this._storage[i]) {
+            return true;
+        }
+    }
+    return false;
+};
+
+// O(n)
+Queue.prototype.until = function until(value) {
+    for (var i = this._head; i < this._tail; i += 1) {
+        if (this._storage[i] === value) {
+            return i - this._head + 1
+        } 
+    }
+    return null;
+}
+```
+
 ### Set
 
 ### Stack
