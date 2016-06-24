@@ -124,6 +124,25 @@ Stack.prototype.count = function count() {
 
 ### Bubble Sort
 
+A comparison sort that repeatedly swaps adjacent elements that are out of order. It makes n-1 passes through the list, and on each pass places the next largest value in its proper place. In essence, each item "bubbles" up to the location where it belongs.
+
+```
+function bubbleSort(array) {
+  for (var i = 1; i < array.length; i += 1) {
+    for (var j = 0; j < array.length; j += 1) {
+      // if current element is less than next
+      if (array[j] > array[j+1]) {
+        // swap
+        var temp = array[j];
+        array[j] = array[j+1];
+        array[j+1] = temp;
+      }
+    }
+  }
+  return array;
+}
+```
+
 ### Selection Sort
 
 ### Insertion Sort
