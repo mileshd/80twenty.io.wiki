@@ -214,10 +214,13 @@ For each position, compare value of element with previous elements and swap posi
 element is larger.
 
 ```
-[3,4,5|
+[3,4,5|1,2,6]
 sorted| unsorted
 swaps:
-[3,4,1,5|2
+[3,4,1,5|2,6]
+[3,1,4,5|2,6]
+[1,3,4,5|2,6]
+now repeat for the next unsorted element
 ```
 
 ```
