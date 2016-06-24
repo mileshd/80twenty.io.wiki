@@ -127,6 +127,7 @@ Stack.prototype.count = function count() {
 A comparison sort that repeatedly swaps adjacent elements that are out of order. It makes n-1 passes through the list, and on each pass places the next largest value in its proper place. In essence, each item "bubbles" up to the location where it belongs.
 
 Time Complexity: O(n^2)
+
 Space Complexity: O(1) (Sorts within passed in array)
 
 ```
