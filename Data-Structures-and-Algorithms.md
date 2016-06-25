@@ -270,6 +270,68 @@ function swap(arr, i1, i2) {
 ```
 ### Merge Sort
 
+Merge sort employs a divide and conquer strategy - merge two sorted subarrays into one sorted array.
+
+#### Recursive Top Down Approach
+Recursively break down array into two subarrays and sort them. Subarrays are broken down until they have
+only 1 element.
+
+#### Iterative Bottom Up Approach
+Split array into sublists of size 1, merge adjacent sublists into sorted sublists, repeat until no more sublists.
+
+
+```
+// Array -> Array
+// Sort the passed in array using the Merge Sort algorithm
+
+
+// Array -> Array
+// Sort the passed in array using the Merge Sort algorithm
+
+// console.log(mergeSort([3,4,7,1,6,2])); // [1,2,3,4,6,7]
+
+function mergeSort(array) {
+  // base case
+  if (array.length <= 1) {
+    return array;
+  }
+
+  // recursive call
+  var leftArray = array.slice(0, array.length/2);
+  var rightArray = array.slice(array.length/2);
+  var sortedLeft = mergeSort(leftArray);
+  var sortedRight = mergeSort(rightArray);
+
+  // work
+  return merge(sortedLeft, sortedRight);
+}
+
+// Sorted Array Sorted Array -> Array
+// Combine and sort the two arrays by the smallest value
+
+ //console.log(merge([1,2,5], [4,7,9]));
+
+function merge(left, right) {
+  var result = [], iLeft = 0, iRight = 0;
+
+  while (result.length < (left.length + right.length)) {
+    if (iLeft === left.length) {
+      result = result.concat(right.slice(iRight));
+    }
+    else if (iRight === right.length) {
+      result = result.concat(left.slice(iLeft));
+    } else if (left[iLeft] <= right[iRight]) {
+      result.push(left[iLeft]);
+      iLeft += 1;
+    } else {   
+      result.push(right[iRight]);
+      iRight += 1;
+    }
+  }
+  return result;
+}
+```
+
 ### Quick Sort
 
 ## Searching Algorithms
