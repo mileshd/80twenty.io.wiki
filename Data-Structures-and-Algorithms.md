@@ -29,7 +29,7 @@ Queue.prototype.enqueue = function enqueue(value) {
         this._tail += 1;
         return this.count();
     }
-    return 'Max capacity already reached. Remove element before adding a new one.'
+    return 'Max capacity already reached. Remove element before adding a new one.';
 };
 
 // O(1)
@@ -66,11 +66,11 @@ Queue.prototype.contains = function contains(value) {
 Queue.prototype.until = function until(value) {
     for (var i = this._head; i < this._tail; i += 1) {
         if (this._storage[i] === value) {
-            return i - this._head + 1
+            return i - this._head + 1;
         } 
     }
     return null;
-}
+};
 ```
 
 ### Set
