@@ -88,18 +88,19 @@ function Stack(capacity) {
 
 // O(1)
 Stack.prototype.push = function push(value) {
-  if (this._count < this._capacity) {
-    this._count += 1
+  if (this.count() < this._capacity) {
+    this._count += 1;
     this._storage[this._count] = value;
     return this._count;
   }
-  return 'Max capacity reached. Remove element before adding a new one.'
+  return 'Max capacity reached. Remove element before adding a new one.';
 };
 
 // O(1)
 Stack.prototype.pop = function pop() {
-  this._count -= 1;
   var value = this._storage[this._count];
+  delete this._storage[this._count];
+    this._count -= 1;
   if (this._count < 0) {
     this._count = 0;
   }
@@ -108,7 +109,6 @@ Stack.prototype.pop = function pop() {
 
 // O(1)
 Stack.prototype.peek = function peek() {
-  this._count -= 1;
   return this._storage[this._count];
 };
 
