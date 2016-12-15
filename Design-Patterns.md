@@ -1,0 +1,69 @@
+## Design Pattern
+
+A design pattern is a reusable solution that can be applied to commonly occurring problems in software design.
+
+Design patterns have three main benefits:
+
+1. Patterns are proven solutions. They provide solid approaches to solving issues in software development using proven techniques that reflect the experience and insights the developers that helped define them bring to the pattern.
+
+2. Patterns can be easily reused. A pattern usually reflects an out of the box solution that can be adapted to suit our own needs. This feature makes them quite robust.
+
+3. Patterns can be expressive. When we look at a pattern there's generally a set structure and vocabulary to the solution presented that can help express rather large solutions quite elegantly.
+
+A pattern is initially presented in the form of a rule that establishes a relationship between:
+- A context: defines the problem
+- A system of forces that arises in that context
+- A configuration that allows these forces to resolve themselves in context
+
+The form is the solution to the problem, the context defines the problem.
+
+### Anti-Patterns
+
+An anti-pattern is a bad design that is worthy of documenting.
+
+Examples include: 
+- Polluting the global namespace with global variables
+- Modifying the `Object` class prototype
+- The use of `document.write`
+
+## Creational Design Patterns
+
+Focus on handling object creation mechanisms where objects are created in a manner suitable for the situation in which we're working. The basic approach to object creation might otherwise lead to added complexity in a project whilst these patterns aim to solve this problem by controlling the creation process.
+
+### Constructor
+
+### Factory
+
+### Abstract
+
+### Prototype
+
+### Singleton
+
+### Builder
+
+## Structural Design Patterns
+
+Concerned with object composition and typically identify simple ways to realize relationships between different objects. This helps ensure that when one part of a system changes, the entire structure of the system doesn't need to do the same. They also assist in recasting parts of the system which don't fit a particular purpose into those that do.
+
+### Decorator
+
+### Facade
+
+### Flyweight
+
+### Adapter
+
+### Proxy
+
+## Behavioral Design Patterns
+
+Focus on improving or streamlining the communication between disparate objects in a system.
+
+### Iterator
+
+### Observer
+
+### Mediator
+
+### Visitor
