@@ -37,6 +37,7 @@ Object constructors are used to create specific types of objects - both preparin
 Calling a function with the `new` keyword returns a new object. We can set values on properties of the constructor function's `prototype` property that will be set in the object's prototype chain.
 
 ```
+// Definition
 function Car(model, year, miles) {
   this.model = model;
   this.year = year;
@@ -52,6 +53,32 @@ var civic = new Car("Honda Civic", 2009, 20000);
 console.log(civic.toString()); // Honda Civic has been driven 20000 miles
 ```
 
+### Module
+
+Provides both private and public encapsulation of variables and methods, thus shielding parts from the global scope. What this results in is a reduction in the likelihood of our function names conflicting with other functions defined in additional scripts on the page.
+
+The module pattern encapsulates "privacy", state and organization using closures. The pattern is similar to the IIFE (Immediately invoked function expression) except that an object is returned rather than a function.
+
+```
+// Definition
+var testModule = (function () {
+  var counter = 0;
+
+  return {
+    incrementCounter: function () {
+      return counter += 1;
+    },
+
+    resetCounter: function () {
+      counter = 0;
+    }
+  }
+}());
+
+// Usage
+testModule.incrementCounter(); //1
+testModule.resetCounter(); //0
+```
 ### Factory
 
 ### Abstract
