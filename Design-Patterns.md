@@ -130,6 +130,59 @@ var myRevealingModule = (function () {
 
 ### Singleton
 
+Restricts instantiation of a class to a single object. It creates a new instance of the class if one doesn't exist, and in the event of an instance already existing, it simply returns a reference to that object. In JavaScript, Singletons serve as a shared resource namespace which isolate implementation code from the global namespace so as to provide a single point of access for functions.
+
+```
+var mySingleton = (function () {
+  //stores a reference to the Singleton
+  var instance;
+
+  function init() {
+    // Singleton
+ 
+    // Private methods and variables
+    function privateMethod() {
+      console.log('I am private');
+    }
+    
+    var privateVariable = 'Im also private';
+    
+    var privateRandomNumber = Math.random();
+
+    return {
+      // Public methods and variables
+      publicMethod: function () {
+        console.log('The public can see me!');
+      },
+      publicProperty: 'I am also public',
+      getRandomNumber: function () {
+        return privateRandomNumber;
+      }
+    };
+  };
+
+  return {
+    getInstance: function () {
+      if (!instance) {
+        instance = init();
+      }
+      
+      return instance;
+    }
+  };
+}());
+
+// Usage
+var singleA = mySingleton.getInstance();
+var singleB = mySingleton.getInstance();
+console.log(singleA.getRandomNumber() === singleB.getRandomNumber());
+```
+
+### Applicability
+- There must be exactly one instance of a class, and it must be accessible to clients from a well-known access point.
+- When the sole instance should be extensible by subclassing, and clients should be able to use an extended instance without modifying their code.
+
+Whilst the singleton has valid uses, often when we find ourselves needing it in JavaScript it's a sing that we may need to re-evaluate our design. They're often an indication that modules in a system are either tightly coupled or that logic is overly spread across multiple parts of a codebase. Further, singletons can be more difficult to test due to issues ranging from hidden dependencies, the difficulty in creating multiple instances, difficulty stubbing dependencies and so on.
 
 ## Structural Design Patterns
 
