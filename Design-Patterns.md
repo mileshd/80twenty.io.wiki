@@ -87,15 +87,49 @@ Disadvantages of Module pattern include:
 - We can't access private members in methods that are added to the object at a later point.
 - The inability to create automated unit tests for private members and the additional complexity when bugs require hot fixes.
 
-### Factory
+### Revealing Module Pattern
 
-### Abstract
+Came about from frustration that you need to repeat the name of the main object when we want to call on public methods or access public variables from a module object, and the requirement of the module pattern for having to switch to object literal notation for things he wished to make public.
+
+```
+var myRevealingModule = (function () {
+  var privateVar = 'Ben';
+  var publicVar = 'Hey There';
+
+  function privateFunction() {
+    console.log('Name: ' + privateVar);
+  }
+
+  function publicSetName(name) {
+    privateVar = name;
+  }
+
+  function publicGetName() {
+    privateFunction();
+  }
+
+  // Reveal public pointers to 
+  // private functions and properties
+  return {
+    setName: publicSetName,
+    greeting: publicVar,
+    getName: publicGetName,
+  }
+}());
+```
+
+### Advantages
+- This pattern allows the syntax of our scripts to be more consistent. It also makes it more clear which functions and variables may be accessed publicly which eases readability.
+
+### Disadvantages
+- If a private function refers to a public function, that public function can't be overridden if a patch is necessary. This is because the private function will continue to refer to the private implementation and the pattern doesn't apply to public members, only to functions. As a result, modules created with the Revealing Module Pattern may be more fragile than those created with the original Module pattern, so care should be taken during usage.
+
+### Factory
 
 ### Prototype
 
 ### Singleton
 
-### Builder
 
 ## Structural Design Patterns
 
