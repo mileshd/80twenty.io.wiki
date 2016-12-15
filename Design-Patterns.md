@@ -32,6 +32,26 @@ Focus on handling object creation mechanisms where objects are created in a mann
 
 ### Constructor
 
+Object constructors are used to create specific types of objects - both preparing the object for use and accepting arguments which a constructor can use to set the values of member properties and methods when the object is first created.
+
+Calling a function with the `new` keyword returns a new object. We can set values on properties of the constructor function's `prototype` property that will be set in the object's prototype chain.
+
+```
+function Car(model, year, miles) {
+  this.model = model;
+  this.year = year;
+  this.miles = miles;
+}
+
+Car.prototpye.toString = function () {
+  return this.model + ' has been driven ' + this.miles + ' miles';
+};
+
+// Usage
+var civic = new Car("Honda Civic", 2009, 20000);
+console.log(civic.toString()); // Honda Civic has been driven 20000 miles
+```
+
 ### Factory
 
 ### Abstract
