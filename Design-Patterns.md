@@ -59,6 +59,8 @@ Provides both private and public encapsulation of variables and methods, thus sh
 
 The module pattern encapsulates "privacy", state and organization using closures. The pattern is similar to the IIFE (Immediately invoked function expression) except that an object is returned rather than a function.
 
+In our example, the `counter` variable is fully shielded from our global scope just like a private variable.
+
 ```
 // Definition
 var testModule = (function () {
@@ -79,6 +81,12 @@ var testModule = (function () {
 testModule.incrementCounter(); //1
 testModule.resetCounter(); //0
 ```
+
+Disadvantages of Module pattern include:
+- We access both public and private members differently, when we wish to change visibility, we actually have to make changes to each place the member was used. It's worth remembering that privates are not as flexible as they may initially appear.
+- We can't access private members in methods that are added to the object at a later point.
+- The inability to create automated unit tests for private members and the additional complexity when bugs require hot fixes.
+
 ### Factory
 
 ### Abstract
