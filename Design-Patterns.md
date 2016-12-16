@@ -250,6 +250,28 @@ ObserverList.prototype.removeAt = function removeAt(index) {
   this.observerList.splice(index, 1);
 };
 ```
+
+```
+function Subject() {
+  this.observers = new ObserverList();
+}
+
+Subject.prototype.addObserver = function addObserver(observer) {
+  this.observers.add(observer);
+}
+
+Subject.prototype.removeObserver = function removeObserver(observer) {
+  this.observers.removeAt(this.observers.indexOf(observer, 0));
+};
+
+Subject.prototype.notify = function notify(context) {
+  var observerCount = this.observers.count();
+
+  for (var i=0; i < observerCount; i++) {
+    this.observers.get(i).update(context);
+  }
+};
+```
 ### Mediator
 
 ### Visitor
