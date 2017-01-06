@@ -93,3 +93,37 @@ There are some situations where inheritance makes more sense:
  1. Your inheritance represents an "is-a" relationship and not a "has-a" relationship (Animal -> Human vs. User -> User Details)
  2. You can reuse code from the base classes
  3. You want to make global changes to a derived class by changing a base class.
+
+## Testing
+
+Testing is more important than shipping. Deciding on what constitutes adequate coverage is up to your team, but having 100% coverage (all statements and branches) is how you achieve high confidence. In addition to needing a great testing framework, you need a good coverage tool.
+
+### Single concept per test
+
+## Concurrency
+
+### Prefer Promises over callbacks
+
+## Formatting
+
+Formatting is subjective. The goal is not to argue, but to pick a standard and be consistent.
+
+### Use consistent capitalization
+
+### Function callers and callees should be close
+ - If a function calls another, keep those functions vertically close in the source file. Ideally, keep the caller right above the callee. We tend to read code top-to-bottom.
+
+## Comments
+
+### Only comment things that have business logic complexity.
+ - Comments are an apology, not a requirement. Good code *mostly* documents itself.
+
+### Don't leave commented out code in your codebase.
+
+### Don't have journal comments.
+
+### Avoid positional markers
+ - They usually just add noise. Let the functions and variable names along with the proper indentation and formatting give the visual structure to your code.
+
+### Avoid legal comments in source files
+ - That's what your `LICENSE` file at the top of your source tree is for.
