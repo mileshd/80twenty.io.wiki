@@ -166,7 +166,62 @@ function createMicrobrewery(name) {
 ### Functions should do 1 thing
  - When functions do more than 1 thing, they are harder to compose, test, and reason about. When you can isolate a function to just one action, they can be refactored easily and your code will read much cleaner.
 
+**Bad:**
+```javascript
+function emailClients(clients) {
+  clients.forEach(client => {
+    let clientRecord = database.lookup(client);
+    if (clientRecord.isActive()) {
+      email(client);
+    }
+  });
+}
+```
+
+**Good**:
+```javascript
+function emailClients(clients) {
+  clients.forEach(client => {
+    emailClientIfNeeded(client);
+  });
+}
+
+function emailClientIfNeeded(client) {
+  if (isClientActive(client)) {
+    email(client);
+  }
+}
+
+function isClientActive(client) {
+  let clientRecord = database.lookup(client);
+  return clientRecord.isActive();
+}
+```
+
 ### Function names should say what they do
+
+**Bad:**
+```javascript
+function dateAdd(date, month) {
+  // ...
+}
+
+let date = new Date();
+
+// It's hard to to tell from the function name what is added
+dateAdd(date, 1);
+```
+
+**Good**:
+```javascript
+function dateAddMonth(date, month) {
+  // ...
+}
+
+let date = new Date();
+dateAddMonth(date, 1);
+```
+
 ### Functions should only be one level of abstraction
  - When you have more than one level of abstraction your function is usually doing too much. Splitting up functions leads to reusability and easier testing.
 
