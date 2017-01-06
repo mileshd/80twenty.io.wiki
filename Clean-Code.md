@@ -5,13 +5,158 @@ Don't beat yourself up for first drafts that need improvement. Beat up the code 
 ## Variables
 
 ### Use meaningful and pronounceable variable names
+
+**Bad:**
+```javascript
+var yyyymmdstr = moment().format('YYYY/MM/DD');
+```
+
+**Good**:
+```javascript
+var yearMonthDay = moment().format('YYYY/MM/DD');
+```
+
 ### Use ES6 constants when variable values do not change
+
+**Bad:**
+```javascript
+var FIRST_US_PRESIDENT = "George Washington";
+```
+
+**Good**:
+```javascript
+const FIRST_US_PRESIDENT = "George Washington";
+```
+
 ### Use the same vocabulary for the same type of variable
+
+**Bad:**
+```javascript
+getUserInfo();
+getClientData();
+getCustomerRecord();
+```
+
+**Good**:
+```javascript
+getUser();
+```
+
 ### Use searchable names
+ - We will read more code than we will ever write. It is important that our code is readable and searchable.
+
+**Bad:**
+```javascript
+// What the heck is 525600 for?
+for (var i = 0; i < 525600; i++) {
+  runCronJob();
+}
+```
+
+**Good**:
+```javascript
+// Declare them as capitalized `var` globals.
+var MINUTES_IN_A_YEAR = 525600;
+for (var i = 0; i < MINUTES_IN_A_YEAR; i++) {
+  runCronJob();
+}
+```
+
 ### Use explanatory variables
-### Avoid mental mapping: explicit is always better than implicit.
+
+**Bad:**
+```javascript
+let cityStateRegex = /^(.+)[,\\s]+(.+?)\s*(\d{5})?$/;
+saveCityState(cityStateRegex.match(cityStateRegex)[1], cityStateRegex.match(cityStateRegex)[2]);
+```
+
+**Good**:
+```javascript
+let cityStateRegex = /^(.+)[,\\s]+(.+?)\s*(\d{5})?$/;
+let match = cityStateRegex.match(cityStateRegex)
+let city = match[1];
+let state = match[2];
+saveCityState(city, state);
+```
+
+### Avoid mental mapping
+ - explicit is always better than implicit.
+
+**Bad:**
+```javascript
+var locations = ['Austin', 'New York', 'San Francisco'];
+locations.forEach((l) => {
+  doStuff();
+  doSomeOtherStuff();
+  ...
+  ...
+  ...
+  // Wait, what is `l` for again?
+  dispatch(l);
+});
+```
+
+**Good**:
+```javascript
+var locations = ['Austin', 'New York', 'San Francisco'];
+locations.forEach((location) => {
+  doStuff();
+  doSomeOtherStuff();
+  ...
+  ...
+  ...
+  dispatch(location);
+});
+```
+
 ### Don't add unneeded context
+
+**Bad:**
+```javascript
+var Car = {
+  carMake: 'Honda',
+  carModel: 'Accord',
+  carColor: 'Blue'
+};
+
+function paintCar(car) {
+  car.carColor = 'Red';
+}
+```
+
+**Good**:
+```javascript
+var Car = {
+  make: 'Honda',
+  model: 'Accord',
+  color: 'Blue'
+};
+
+function paintCar(car) {
+  car.color = 'Red';
+}
+```
+
 ### Short-circuiting is cleaner than conditionals: Using ternary expressions
+
+**Bad:**
+```javascript
+function createMicrobrewery(name) {
+  var breweryName;
+  if (name) {
+    breweryName = name;
+  } else {
+    breweryName = 'Hipster Brew Co.';
+  }
+}
+```
+
+**Good**:
+```javascript
+function createMicrobrewery(name) {
+  var breweryName = name || 'Hipster Brew Co.'
+}
+```
 
 ## Functions
 
