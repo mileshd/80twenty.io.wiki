@@ -16,3 +16,15 @@
 ## Incremental Improvement
 - "Let's rewrite it": the great seduction. Incredibly irresponsible. Horrifically expensive. These redesigns create messy code. If you are unable to clean code, you can't write clean code. You can't not do this all at once, you do it incrementally. Clean every day.
 - Always check the code in a little cleaner then when you checked it out.
+
+## Clean Code
+- It is unethical to write messy code.
+- Learn the simple rules and then follow them.
+- The only way to get things done in a hurry is to do them right. Go fast, go well.
+
+## Test Driven Development
+
+3 Laws:
+ 1. You are not allowed to write any production code until you have written a unit test that fails.
+ 2. You are not allowed to write more of a test then is sufficient to fail. Not compiling is failing.
+ 3. You are not allowed to write more production code than is sufficient to pass the failing test.
