@@ -10,3 +10,7 @@
 
 ## Screaming Architectures
 - A good architecture tells you what its for, not what its made from.
+- The technology you use are tools, not an architecture. How the system is delivered is a detail.
+- The goal of a good architect is to delay as many decisions as possible. Decisions about frameworks, databases, etc. The later you make a decision, the more information you have about how to make that decision.
+
+## Incremental Improvement
