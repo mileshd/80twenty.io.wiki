@@ -23,8 +23,11 @@
 - The only way to get things done in a hurry is to do them right. Go fast, go well.
 
 ## Test Driven Development
-
-You are writing executable examples for the system. Short, unambiguous snippets of code. The perfect, low-level documentation.
+You are writing executable examples for the system. Short, unambiguous snippets of code. 
+- Reducing debugging.
+- The perfect, low-level documentation.
+- Leads to good, decoupled code, as you need to write testable code with you write tests first.
+- Get a suite of tests that you trust. This lets you clean code with confidence.
 
 3 Laws:
  1. You are not allowed to write any production code until you have written a unit test that fails.
