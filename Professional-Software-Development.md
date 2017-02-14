@@ -29,6 +29,7 @@ You are writing executable examples for the system. Short, unambiguous snippets 
 - Leads to good, decoupled code, as you need to write testable code with you write tests first.
 - Get a suite of tests that you trust. This lets you clean code with confidence.
 - There is no meaningful goal short of 100% test coverage. Doesn't mean you will achieve it, its an asymptotic goal. QA should find nothing.
+- The only manual testing that should be done is exploratory. Manual test scripts are immoral.
 
 3 Laws:
  1. You are not allowed to write any production code until you have written a unit test that fails.
