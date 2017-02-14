@@ -14,3 +14,5 @@
 - The goal of a good architect is to delay as many decisions as possible. Decisions about frameworks, databases, etc. The later you make a decision, the more information you have about how to make that decision.
 
 ## Incremental Improvement
+- "Let's rewrite it": the great seduction. Incredibly irresponsible. Horrifically expensive. These redesigns create messy code. If you are unable to clean code, you can't write clean code. You can't not do this all at once, you do it incrementally. Clean every day.
+- Always check the code in a little cleaner then when you checked it out.
