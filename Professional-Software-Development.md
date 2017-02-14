@@ -35,3 +35,7 @@ You are writing executable examples for the system. Short, unambiguous snippets 
  1. You are not allowed to write any production code until you have written a unit test that fails.
  2. You are not allowed to write more of a test then is sufficient to fail. Not compiling is failing.
  3. You are not allowed to write more production code than is sufficient to pass the failing test.
+
+## Saying No
+- If you say you will try to do something that is not possible, you are lying. That lie will come back to bite you. If you say "I'll try" to your boss, they'll hear "I'll do it.".
+- Saying you'll try will not make you use a different process or increase your odds off success. Stress/pressure does not produce better software.
