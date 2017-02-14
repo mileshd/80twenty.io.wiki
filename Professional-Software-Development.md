@@ -24,6 +24,8 @@
 
 ## Test Driven Development
 
+You are writing executable examples for the system. Short, unambiguous snippets of code. The perfect, low-level documentation.
+
 3 Laws:
  1. You are not allowed to write any production code until you have written a unit test that fails.
  2. You are not allowed to write more of a test then is sufficient to fail. Not compiling is failing.
