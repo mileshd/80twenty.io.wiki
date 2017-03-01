@@ -57,6 +57,12 @@ If the business pushes you for a more refined estimate, push back with "No". An 
 
 ## You to say no
 
+You were hired for your knowledge so you have the privilege and responsibility to say "No" when the answer is no.
+
 ## Continuous Aggressive Learning
 
+You chose a career that requires grooming, maintenance. It is not your employer's job to manage your career. That means putting in 10 hours to improve your craft beyond the 40 hours for your employer.
+
 ## Mentoring
+
+The number of programmers doubles every 5 years. That means at any given time, half of the world's programmers have less than 5 years experience. For the sake of the industry, it is your responsibility to spread your knowledge.
