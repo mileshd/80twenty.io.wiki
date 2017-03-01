@@ -21,3 +21,9 @@ https://www.youtube.com/watch?v=BSaAMQVq01E
 ## Nothing in the system should be fragile
 
 ## We cover for each other
+
+## Honest Estimates
+
+## You to say no
+
+## Continuous Aggressive Learning
