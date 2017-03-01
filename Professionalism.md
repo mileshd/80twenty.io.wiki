@@ -1,5 +1,7 @@
 Expectations of our software developers
 
+https://www.youtube.com/watch?v=BSaAMQVq01E
+
 ## We will not ship shit
 
 ## We will always be ready
